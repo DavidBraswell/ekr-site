@@ -15,8 +15,8 @@ const body = Inter({
 
 
 export const metadata: Metadata = {
-  title: "Eric K. Roberts Attorney at Law LLC",
-  description: "Dedicated, personalized legal representation in Mobile, Alabama",
+  title: "Eric K. Roberts Attorney at Law | Mobile, AL",
+  description: "Personal injury and criminal defense attorney in Mobile, Alabama. Dedicated, personalized legal representation. Call (251) 433-0357. ",
 };
 
 
