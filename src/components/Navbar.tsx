@@ -13,7 +13,7 @@ export default function Navbar() {
         <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/80 backdrop-blur">
         <nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
             <Link href="/" className="flex flex-col items-center text-center leading-tight">
-                <span className="font-heading text-xl font-semibold text-amber">
+                <span className="font-heading text-3xl font-semibold text-amber">
                     {site.name}
                 </span>
                 <span className="text-l uppsercase tracking-widest text-slate-700">
@@ -22,7 +22,7 @@ export default function Navbar() {
             </Link>
 
             {/* Desktop links */}
-            <ul className="hidden items-center gap-8 md:flex">
+            <ul className="hidden items-center text-xl gap-8 md:flex">
             {site.nav.map((item) => (
                 <li key={item.href}>
                 <Link
