@@ -5,6 +5,14 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   reactCompiler: true,
+  async redirects() {
+    return [
+      { source: "/home", destination: "/", permanent: true },
+      { source: "/about_us", destination: "/about", permanent: true },
+      { source: "/contact_us", destination: "/contact", permanent: true },
+      { source: "/testimonials", destination: "/#testimonials", permanent: true },
+    ];
+  },
   turbopack: {
     rules: {
       "*.css": {
@@ -16,3 +24,6 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
+
+
