@@ -9,13 +9,18 @@ export default function Home() {
   return (
     <main>
       {/* Hero */}
-      <section className="border-y-7 border-amber bg-navy text-cream">
+      <section className="relative border-y-7 border-amber bg-navy text-cream"
+          style={{
+            backgroundImage: "url('/background.jpg')",
+            backgroundRepeat: "repeat",
+            backgroundSize: "150px",
+          }}>
         <div className="mx-auto grid max-w-6xl items-end gap-8 px-4 md:grid-cols-2">
-          <div className="py-10 md:self-center md:py-0">
-            <h1 className="font-heading text-4xl md:text-5xl">
+          <div className="py-10 md:self-center md:py-0 ">
+            <h1 className="font-heading text-4xl md:text-6xl [text-shadow:0_2px_4px_rgba(0,0,0,0.5),0_4px_16px_rgba(0,0,0,0.4)]">
               Wronged in Mobile? You don&apos;t have to fight alone.
             </h1>
-            <p className="mt-4 max-w-xl text-lg text-cream/80">
+            <p className="mt-4 max-w-xl text-2xl text-cream [text-shadow:0_2px_4px_rgba(0,0,0,0.5),0_4px_16px_rgba(0,0,0,0.4)]">
               Sincere, personalized legal representation for injury victims and people facing criminal charges in the Mobile area for almost 20 years.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
@@ -27,7 +32,7 @@ export default function Home() {
               </a>
               <Link 
                 href="/contact"
-                className="inline-block border bg-amber border-cream/40 px-6 py-3 font-semibold text-navy transition duration-200 hover:-translate-y-0.5 hover:-translate-x-1 hover:shadow-lg hover:shadow-amber/40"
+                className="inline-block border bg-amber/60 border-black/40 px-6 py-3 font-semibold text-navy transition duration-200 hover:-translate-y-0.5 hover:-translate-x-1 hover:shadow-lg hover:shadow-amber/40"
               >Send a Message</Link>
             </div>
           </div>
@@ -43,12 +48,12 @@ export default function Home() {
         </div>
       </section>
       {/* Highlights */}
-        <section className="bg-white">
+        <section className="bg-cream">
           <div className="mx-auto max-w-6xl px-4 py-12">
             <div className="grid gap-8 md:grid-cols-3">
               {site.highlights.map((h) => (
-                <div key={h.title} className="border-t-4 border-amber pt-4">
-                  <h2 className="font-heading text-xl">{h.title}</h2>
+                <div key={h.title} className="border-t-2 border-amber pt-4">
+                  <h2 className="font-heading font-bold text-center leading-snug text-xl">{h.title}</h2>
                   <p className="mt-2 leading-relaxed">{h.text}</p>
                 </div>
               ))}
@@ -58,7 +63,7 @@ export default function Home() {
       {/* Testimonial Cards */}
       <section id="testimonials" className="bg-cream">
         <div className="mx-auto max-w-6xl px-4 py-12">
-          <h2 className="font-semibold text-navy text-center underline underline-offset-4 decoration-amber/60 text-3xl">Client Testimonials</h2>
+          <h2 className="font-semibold font-heading text-navy text-center decoration-amber/60 text-3xl">Client Testimonials</h2>
           <div className="mt-4 flex items-center justify-center gap-2 text-sm">
             <GoogleLogo/>
             <StarRating rating={5} />

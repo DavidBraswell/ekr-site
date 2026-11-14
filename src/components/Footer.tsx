@@ -2,12 +2,20 @@ import { site } from "@/content/site";
 
 export default function Footer() {
   return (
-    <footer className="border-t-4 border-amber bg-navy text-cream">
-      <div className="mx-auto max-w-6xl px-4 py-12">
+    <footer
+        className="relative border-t-4 border-amber bg-navy text-cream"
+        style={{
+          backgroundImage: "url('/background.jpg')",
+          backgroundRepeat: "repeat",
+          backgroundSize: "250px",
+        }}
+      >
+      <div className="absolute inset-0" />
+      <div className=" relative mx-auto max-w-6xl px-4 py-12">
             <div className="flex flex-col items-center gap-8 md:flex-row md:items-center md:justify-between">
             {/* Left: name and title, centered on each other */}
             <div className="text-center">
-                <p className="font-heading text-xl text-amber">{site.name}</p>
+                <p className="font-heading font-bold text-xl text-amber">{site.name}</p>
                 <p className="text-sm tracking-widest text-cream/70">
                 {site.title}
                 </p>

@@ -9,99 +9,86 @@ export default function Services() {
 
   return (
     <main>
-      
-      <section className="border-y-7  border-amber bg-navy text-cream">
-        <div className="mx-auto max-w-6xl px-4 py-16 md:py-20">
-          <h1 className="mt-3 max-w-3xl font-heading text-4xl md:text-5xl">
-            Have you been wronged or injured?
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg text-cream/80">
-            If so, you should not speak to an insurance adjuster or anyone
-            until you have spoken to a lawyer as soon as possible.
-          </p>
+      <section
+        className="border-y-7 border-amber bg-navy text-cream"
+        style={{
+          backgroundImage: "url('/background.jpg')",
+          backgroundRepeat: "repeat",
+          backgroundSize: "150px",
+        }}
+      >
+        <div className="mx-auto max-w-6xl px-4 py-14 md:py-20">
+          <div className="max-w-3xl">
+            <h1 className="font-heading text-4xl leading-tight md:text-5xl [text-shadow:0_2px_4px_rgba(0,0,0,0.5),0_4px_16px_rgba(0,0,0,0.4)]">
+              Our firm is dedicated to{" "}
+              <span className="text-amber">righting the wrong</span> that you have
+              experienced.
+            </h1>
+            <p className="mt-6 text-xl leading-relaxed text-cream md:text-2xl [text-shadow:0_2px_4px_rgba(0,0,0,0.5),0_4px_16px_rgba(0,0,0,0.4)]">
+              Some cases are time sensitive, so speak to a lawyer{" "}
+              <strong className="italic text-amber">before</strong> speaking to an
+              insurance adjuster.
+            </p>
+          </div>
         </div>
       </section>
 
-    
-      <section className="mx-auto max-w-6xl px-4 py-14">
-        <div className="grid items-center gap-10 md:grid-cols-2">
-          <p className="text-lg leading-relaxed">
-            All cases have a certain length of time by which you must file your
-            lawsuit; therefore, it is very important that you speak with an
-            attorney as soon as possible.
-          </p>
-          <p className="border-l-4 border-amber pl-6 font-heading text-2xl leading-snug">
-            Our firm is dedicated to righting the wrong that you have
-            experienced.
-          </p>
-        </div>
-      </section>
-
-     
-      <section className="bg-white">
+           
+      <section className="bg-cream/80">
         <div className="mx-auto max-w-6xl px-4 py-14">
           <h2 className="mx-auto max-w-2xl text-center font-heading text-2xl leading-snug md:text-3xl">
-            Our firm provides sincere and personal legal representation to
-            victims who have been injured in:
+            We provide sincere and personal legal representation to
+            victims who have been wronged or injured in:
           </h2>
-          <div className="mx-auto mt-4 h-0.5 w-16 bg-amber" />
+          <div className="mx-auto mt-1 h-0.5 w-full max-w-sm bg-black" />
+            <ul className="mt-10 grid gap-x-12 md:grid-cols-2">
+              {injury.map((area, i) => (
+                <li key={area} className="p-6 text-center">
+                  <span className="inline-block underline underline-offset-3 px-6 pb-3 font-heading text-2xl">
+                    {area}
+                  </span>
+                </li>
+              ))}
+            </ul>
+        </div>
+      
 
-          <ul className="mt-10 grid gap-5 md:grid-cols-2">
-            {injury.map((area, i) => (
-              <li
-                key={area}
-                className="flex items-center gap-5 border border-navy/10 bg-cream p-6 shadow-sm shadow-navy/10 transition duration-200 hover:-translate-y-0.5 hover:shadow-lg md:last:odd:col-span-2"
-              >
-                <span className="font-heading text-4xl text-amber">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <span className="font-heading text-xl">{area}</span>
-              </li>
+
+        <div className="mx-auto max-w-6xl px-4 py-8">
+          <h2 className="mx-auto max-w-2xl text-center font-heading text-2xl leading-snug md:text-3xl">
+            As well as in any and all criminal cases where charges may be filed against you:</h2>
+          <div className="mx-auto mt-1 h-0.5 w-full max-w-sm bg-black" />
+          <ul className="mt-10 grid gap-x-12 md:grid-cols-3">
+            {site.practiceAreas.criminal.map((court) => (
+            <li key={court} className="p-6 text-center underline underline-offset-3 font-heading text-2xl">
+                {court}
+            </li>
             ))}
           </ul>
-        </div>
-      </section>
 
-     
-      <section className="border-y-7 border-amber bg-navy text-cream">
-        <div className="mx-auto max-w-6xl px-4 py-14">
-          <h2 className="text-center font-heading text-3xl">Criminal Cases</h2>
-
-          <ol className="mt-10 grid gap-px bg-cream/15 md:grid-cols-3">
-            {site.practiceAreas.criminal.map((court) => (
-              <li
-                key={court}
-                className="bg-navy p-8 text-center font-heading text-2xl"
-              >
-                {court}
-              </li>
-            ))}
-          </ol>
-
-          <p className="mt-8 text-center text-lg text-cream/80">
-            Any and all cases whereby charges may be filed against you.
-          </p>
         </div>
       </section>
 
     
-      <section className="mx-auto max-w-6xl px-4 py-14 text-center">
-        <p className="font-heading text-2xl">Not sure where your case fits?</p>
-        <div className="mt-6 flex flex-wrap justify-center gap-4">
-          <a
-            href={site.phoneHref}
-            className="inline-block bg-amber px-6 py-3 font-semibold text-navy transition duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-amber/40"
-          >
-            Call {site.phone}
-          </a>
-          <Link
-            href="/contact"
-            className="inline-block border border-navy/30 px-6 py-3 font-semibold transition-colors duration-200 hover:bg-navy/5"
-          >
-            Send a Message
-          </Link>
-        </div>
-      </section>
+  <section className="bg-cream/80 px-4 pb-16">
+    <div className="mx-auto max-w-xl border-2 border-amber bg-white p-8 text-center text-navy shadow-xl shadow-black/20">
+      <p className="font-heading text-2xl">Not sure where your case fits?</p>
+      <div className="mt-6 flex flex-wrap justify-center gap-4">
+        <a
+          href={site.phoneHref}
+          className="inline-block bg-amber px-6 py-3 font-semibold text-navy transition duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-amber/40"
+        >
+          Call {site.phone}
+        </a>
+        <Link
+          href="/contact"
+          className="inline-block border border-navy/40 px-6 py-3 font-semibold text-navy transition-colors duration-200 hover:bg-navy/5"
+        >
+          Send a Message
+        </Link>
+      </div>
+    </div>
+  </section>
     </main>
   );
 }

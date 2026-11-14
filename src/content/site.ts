@@ -99,7 +99,7 @@ export const site = {
         text: "In most cases, we work on a contingency fee. If we don't recover money on your behalf, you owe nothing out of pocket.",
       },
       {
-        title: "We Come to You",
+        title: "We Can Come to You",
         text: "We'll meet at your home, your office, or another convenient location, with evening and weekend appointments if needed.",
       },
       {
