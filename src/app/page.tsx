@@ -62,7 +62,7 @@ export default function Home() {
         </section>
       {/* Testimonial Cards */}
       <section id="testimonials" className="bg-cream">
-        <div className="mx-auto max-w-6xl px-4 py-12">
+        <div className="mx-auto max-w-6xl px-4 py-10">
           <h2 className="font-semibold font-heading text-navy text-center decoration-amber/60 text-3xl">Client Testimonials</h2>
           <div className="mt-4 flex items-center justify-center gap-2 text-sm">
             <GoogleLogo/>

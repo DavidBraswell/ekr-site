@@ -40,7 +40,7 @@ export default function Services() {
             We provide sincere and personal legal representation to
             victims who have been wronged or injured in:
           </h2>
-          <div className="mx-auto mt-1 h-0.5 w-full max-w-sm bg-black" />
+          <div className="mx-auto mt-1 h-0.5 w-50 max-w-sm bg-black" />
             <ul className="mt-10 grid gap-x-12 md:grid-cols-2">
               {injury.map((area, i) => (
                 <li key={area} className="p-6 text-center">
@@ -57,7 +57,7 @@ export default function Services() {
         <div className="mx-auto max-w-6xl px-4 py-8">
           <h2 className="mx-auto max-w-2xl text-center font-heading text-2xl leading-snug md:text-3xl">
             As well as in any and all criminal cases where charges may be filed against you:</h2>
-          <div className="mx-auto mt-1 h-0.5 w-full max-w-sm bg-black" />
+          <div className="mx-auto mt-1 h-0.5 w-160 max-w-md bg-black" />
           <ul className="mt-10 grid gap-x-12 md:grid-cols-3">
             {site.practiceAreas.criminal.map((court) => (
             <li key={court} className="p-6 text-center underline underline-offset-3 font-heading text-2xl">
@@ -70,8 +70,8 @@ export default function Services() {
       </section>
 
     
-  <section className="bg-cream/80 px-4 pb-16">
-    <div className="mx-auto max-w-xl border-2 border-amber bg-white p-8 text-center text-navy shadow-xl shadow-black/20">
+  <section className="bg-cream/80 px-4 pb-12">
+    <div className="mx-auto max-w-120 border-2 border-amber bg-white p-8 text-center text-navy shadow-xl shadow-black/20">
       <p className="font-heading text-2xl">Not sure where your case fits?</p>
       <div className="mt-6 flex flex-wrap justify-center gap-4">
         <a
