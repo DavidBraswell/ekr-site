@@ -16,7 +16,7 @@ export default function Home() {
               Wronged in Mobile? You don&apos;t have to fight alone.
             </h1>
             <p className="mt-4 max-w-xl text-lg text-cream/80">
-              Sincere, personalized legal representation for injury victims and people facing criminal charges.
+              Sincere, personalized legal representation for injury victims and people facing criminal charges in the Mobile area for almost 20 years.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <a
@@ -26,9 +26,9 @@ export default function Home() {
                 Call {site.phone}
               </a>
               <Link 
-                href="/about"
-                className="inline-block border border-cream/40 px-6 py-3 font-semibold text-cream hover:bg-cream/10"
-              >About Eric</Link>
+                href="/contact"
+                className="inline-block border bg-amber border-cream/40 px-6 py-3 font-semibold text-navy transition duration-200 hover:-translate-y-0.5 hover:-translate-x-1 hover:shadow-lg hover:shadow-amber/40"
+              >Send a Message</Link>
             </div>
           </div>
 
@@ -42,7 +42,19 @@ export default function Home() {
           />
         </div>
       </section>
-
+      {/* Highlights */}
+        <section className="bg-white">
+          <div className="mx-auto max-w-6xl px-4 py-12">
+            <div className="grid gap-8 md:grid-cols-3">
+              {site.highlights.map((h) => (
+                <div key={h.title} className="border-t-4 border-amber pt-4">
+                  <h2 className="font-heading text-xl">{h.title}</h2>
+                  <p className="mt-2 leading-relaxed">{h.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
       {/* Testimonial Cards */}
       <section id="testimonials" className="bg-cream">
         <div className="mx-auto max-w-6xl px-4 py-12">
@@ -52,9 +64,9 @@ export default function Home() {
             <StarRating rating={5} />
             <span>{site.googleRating} on Google · {site.googleReviewCount} reviews </span>
           </div>
-          <div className="mt-8 grid gap-6 md:grid-cols-3">
+          <div className="mt-8 grid items-start gap-6 md:grid-cols-3">
             {site.testimonials.map((t) => (
-                  <blockquote key={t.name} className="flex flex-col border border-navy/15 bg-white p-6 text-navy">
+                  <blockquote key={t.name} className="flex flex-col shadow-lg shadow-navy/30 border border-navy/15 bg-white p-6 text-navy transition duration-200 hover:-translate-y-1">
                     {(t.rating || t.source === "Google") && (
                       <div className="mb-3 flex items-center justify-between">
                         {t.rating ? <StarRating rating={t.rating} /> : <span />}

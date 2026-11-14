@@ -1,0 +1,44 @@
+import { site } from "@/content/site";
+
+export default function Footer() {
+  return (
+    <footer className="border-t-4 border-amber bg-navy text-cream">
+      <div className="mx-auto max-w-6xl px-4 py-12">
+            <div className="flex flex-col items-center gap-8 md:flex-row md:items-center md:justify-between">
+            {/* Left: name and title, centered on each other */}
+            <div className="text-center">
+                <p className="font-heading text-xl text-amber">{site.name}</p>
+                <p className="text-sm tracking-widest text-cream/70">
+                {site.title}
+                </p>
+            </div>
+
+            {/* Right: contact info */}
+            <div className="space-y-1 text-center md:text-right">
+                <p>
+                <a href={site.phoneHref} className="hover:text-amber">
+                    {site.phone}
+                </a>
+                </p>
+                <p>
+                <a href={`mailto:${site.email}`} className="hover:text-amber">
+                    {site.email}
+                </a>
+                </p>
+                <p className="text-cream/70">
+                {site.address.street}, {site.address.city}, {site.address.state}{" "}
+                {site.address.zip}
+                </p>
+            </div>
+            </div>
+
+        <p className="mt-10 border-t border-cream/15 pt-6 text-sm text-cream/70">
+          {site.disclaimer}
+        </p>
+        <p className="mt-2 text-sm text-cream/50">
+          © 2026. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  );
+}

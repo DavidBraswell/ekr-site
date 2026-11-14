@@ -92,7 +92,20 @@ export const site = {
         "Mr. Roberts is a great attorney. He is knowledgeable and efficient. He handled my legal matter with the municipal court. I will definitely call Attorney Roberts for any legal problems!",
       name: "Alonzo Williams",
     },
-    
-    
   ],
+    highlights: [
+      {
+        title: "No Fee Unless We Recover",
+        text: "In most cases, we work on a contingency fee. If we don't recover money on your behalf, you owe nothing out of pocket.",
+      },
+      {
+        title: "We Come to You",
+        text: "We'll meet at your home, your office, or another convenient location, with evening and weekend appointments if needed.",
+      },
+      {
+        title: "Personal Attention",
+        text: "We make every effort to take your legal burden off your shoulders, while keeping you informed every step of the way.",
+      },
+  ],
+    
 };

@@ -16,7 +16,7 @@ export default function Navbar() {
                 <span className="font-heading text-3xl font-semibold text-amber">
                     {site.name}
                 </span>
-                <span className="text-l uppsercase tracking-widest text-slate-700">
+                <span className="text-l tracking-widest text-slate-700">
                     {site.title}
                 </span>
             </Link>
@@ -25,13 +25,16 @@ export default function Navbar() {
             <ul className="hidden items-center text-xl gap-8 md:flex">
             {site.nav.map((item) => (
                 <li key={item.href}>
-                <Link
-                    href={item.href}
-                    className={ 
-                        pathname === item.href ? "text-amber" : "text-slate-700 hover:text-amber"}
-                >
-                    {item.label}
-                </Link>
+                    <Link
+                        href={item.href}
+                        className={`transition-colors duration-200 ${
+                            pathname === item.href
+                            ? "text-amber"
+                            : "text-slate-700 hover:text-amber"
+                        }`}
+                        >
+                        {item.label}
+                    </Link>
                 </li>
             ))}
             
