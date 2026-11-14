@@ -54,7 +54,7 @@ export default function Home() {
               {site.highlights.map((h) => (
                 <div key={h.title} className="border-t-2 border-amber pt-4">
                   <h2 className="font-heading font-bold text-center leading-snug text-2xl">{h.title}</h2>
-                  <p className="mt-4 text-lg text-center leading-relaxed">{h.text}</p>
+                  <p className="mt-4 text-lg text-center">{h.text}</p>
                 </div>
               ))}
             </div>
