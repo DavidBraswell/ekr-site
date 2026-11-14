@@ -53,8 +53,8 @@ export default function Home() {
             <div className="grid gap-8 md:grid-cols-3">
               {site.highlights.map((h) => (
                 <div key={h.title} className="border-t-2 border-amber pt-4">
-                  <h2 className="font-heading font-bold text-center leading-snug text-xl">{h.title}</h2>
-                  <p className="mt-2 leading-relaxed">{h.text}</p>
+                  <h2 className="font-heading font-bold text-center leading-snug text-2xl">{h.title}</h2>
+                  <p className="mt-4 text-lg text-center leading-relaxed">{h.text}</p>
                 </div>
               ))}
             </div>
@@ -62,7 +62,7 @@ export default function Home() {
         </section>
       {/* Testimonial Cards */}
       <section id="testimonials" className="bg-cream">
-        <div className="mx-auto max-w-6xl px-4 py-10">
+        <div className="mx-auto max-w-6xl px-4 py-8">
           <h2 className="font-semibold font-heading text-navy text-center decoration-amber/60 text-3xl">Client Testimonials</h2>
           <div className="mt-4 flex items-center justify-center gap-2 text-sm">
             <GoogleLogo/>
