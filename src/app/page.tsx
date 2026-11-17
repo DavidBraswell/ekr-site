@@ -52,8 +52,8 @@ export default function Home() {
           <div className="mx-auto max-w-6xl px-4 py-12">
             <div className="grid gap-8 md:grid-cols-3">
               {site.highlights.map((h) => (
-                <div key={h.title} className="border-t-2 border-amber pt-4">
-                  <h2 className="font-heading font-bold text-center leading-snug text-2xl">{h.title}</h2>
+                <div key={h.title} className="">
+                  <h2 className="font-heading font-bold underline underline-offset-4 decoration-2 decoration-amber text-center leading-snug text-2xl">{h.title}</h2>
                   <p className="mt-4 text-lg text-center">{h.text}</p>
                 </div>
               ))}
