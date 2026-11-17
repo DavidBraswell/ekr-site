@@ -28,7 +28,7 @@ export default function Home() {
                 href={site.phoneHref}
                 className="inline-block bg-amber px-6 py-3 font-semibold text-navy transition duration-200 hover:-translate-y-0.5 hover:-translate-x-1 hover:shadow-lg hover:shadow-amber/40"
               >
-                Call {site.phone}
+                Call Eric Today
               </a>
               <Link 
                 href="/contact"

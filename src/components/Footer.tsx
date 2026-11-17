@@ -1,4 +1,5 @@
 import { site } from "@/content/site";
+import Image from "next/image";
 
 export default function Footer() {
   return (
@@ -19,6 +20,16 @@ export default function Footer() {
                 <p className="text-sm tracking-widest text-cream/70">
                 {site.title}
                 </p>
+            </div>
+
+            <div>
+              <Image
+                src="/avvo.jpg"
+                alt="Eric K. Roberts"
+                width={200}
+                height={63}
+                className="h-auto w-28 bg-amber p-0.5 md:w-32"
+                />
             </div>
 
             {/* Right: contact info */}

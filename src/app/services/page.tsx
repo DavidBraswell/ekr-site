@@ -17,7 +17,7 @@ export default function Services() {
           backgroundSize: "150px",
         }}
       >
-        <div className="mx-auto max-w-6xl px-4 py-14 md:py-20">
+        <div className="mx-auto max-w-6xl px-4 py-14 md:py-20"> 
           <div className="max-w-3xl">
             <h1 className="font-heading text-4xl leading-tight md:text-5xl [text-shadow:0_2px_4px_rgba(0,0,0,0.5),0_4px_16px_rgba(0,0,0,0.4)]">
               Our firm is dedicated to{" "}
@@ -26,8 +26,7 @@ export default function Services() {
             </h1>
             <p className="mt-6 text-xl leading-relaxed text-cream md:text-2xl [text-shadow:0_2px_4px_rgba(0,0,0,0.5),0_4px_16px_rgba(0,0,0,0.4)]">
               Some cases are time sensitive, so speak to a lawyer{" "}
-              <strong className="italic text-amber">before</strong> speaking to an
-              insurance adjuster.
+              <strong className="italic text-amber">before</strong> speaking to anyone else, such as an insurance adjuster.
             </p>
           </div>
         </div>
@@ -35,16 +34,18 @@ export default function Services() {
 
            
       <section className="bg-cream/80">
+      
         <div className="mx-auto max-w-6xl px-4 py-14">
+          
           <h2 className="mx-auto max-w-2xl text-center font-heading text-2xl leading-snug md:text-3xl">
             We provide sincere and personal legal representation to
             victims who have been wronged or injured in:
           </h2>
-          <div className="mx-auto mt-1 h-0.5 w-50 max-w-sm bg-black" />
+          
             <ul className="mt-10 grid gap-x-12 md:grid-cols-2">
-              {injury.map((area, i) => (
+              {injury.map((area) => (
                 <li key={area} className="p-6 text-center">
-                  <span className="inline-block underline underline-offset-3 px-6 pb-3 font-heading text-2xl">
+                  <span className="inline-block underline decoration-amber underline-offset-3 px-6 pb-3 font-heading text-2xl">
                     {area}
                   </span>
                 </li>
@@ -57,10 +58,10 @@ export default function Services() {
         <div className="mx-auto max-w-6xl px-4 py-8">
           <h2 className="mx-auto max-w-2xl text-center font-heading text-2xl leading-snug md:text-3xl">
             As well as in any and all criminal cases where charges may be filed against you:</h2>
-          <div className="mx-auto mt-1 h-0.5 w-160 max-w-md bg-black" />
+        {/* <div className="mx-auto mt-1 h-0.5 w-full max-w-md bg-black" /> */}
           <ul className="mt-10 grid gap-x-12 md:grid-cols-3">
             {site.practiceAreas.criminal.map((court) => (
-            <li key={court} className="p-6 text-center underline underline-offset-3 font-heading text-2xl">
+            <li key={court} className="p-6 text-center underline decoration-amber underline-offset-3 font-heading text-2xl">
                 {court}
             </li>
             ))}

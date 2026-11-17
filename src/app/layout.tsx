@@ -3,6 +3,8 @@ import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer"
+import FloatingCta from "@/components/FloatingCta";
+
 const heading = Playfair_Display({
   subsets: ["latin"],
   variable: "--font-heading",
@@ -15,8 +17,13 @@ const body = Inter({
 
 
 export const metadata: Metadata = {
-  title: "Eric K. Roberts Attorney at Law | Mobile, AL",
-  description: "Personal injury and criminal defense attorney in Mobile, Alabama. Car accidents, wrongful death, nursing home abuse, and more. Call (251) 433-0357.",
+  title: {
+    default: "Eric K. Roberts Attorney at Law | Mobile, AL",
+    template: "%s | Eric K. Roberts Attorney at Law",
+  },
+  description:
+    "Personal injury and criminal defense attorney in Mobile, Alabama. Car accidents, wrongful death, nursing home abuse, and more. Call (251) 433-0357.",
+  robots: { index: false, follow: false }, // remove at launch 
 };
 
 
@@ -25,12 +32,13 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return (
+  return ( 
     <html lang="en" className={`${heading.variable} ${body.variable}`}>
       <body className="bg-white font-body text-slate-900 antialiased">
-        <Navbar />
+        <Navbar /> 
         {children}
         <Footer />
+        <FloatingCta />
       </body>
     </html>
   );
