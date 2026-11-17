@@ -108,7 +108,7 @@ export const site = {
       },
   ],
     bio: [
-      "Eric K. Roberts is a graduate of Auburn University, where he majored in Criminology with a minor in Political Science. He earned his law degree with honors from the University of Alabama School of Law.",
+      "Mr. Roberts is a graduate of Auburn University, where he majored in Criminology with a minor in Political Science. He earned his law degree with honors from the University of Alabama School of Law.",
       "At Alabama Law, he founded and served as president of the Civil Rights Law Student Association, served on the Managing Board of the Alabama Law & Psychology Review, and was a member of the National Trial Team. He received numerous awards for advocacy and community service.",
       "Mr. Roberts has practiced law in the Mobile area for almost 20 years, handling cases against individuals, small businesses, and large corporations.",
       "Additionally, he has served on numerous boards in the Mobile community, and he is currently a member of the 100 Black Men of Mobile and the Mobile Alumni Chapter of Kappa Alpha Psi.",

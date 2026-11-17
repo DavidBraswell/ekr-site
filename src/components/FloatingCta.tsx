@@ -15,7 +15,7 @@ export default function FloatingCta() {
       if (sessionStorage.getItem("cta-dismissed")) setDismissed(true);
     } catch {}
 
-    const onScroll = () => setScrolled(window.scrollY > 600);
+    const onScroll = () => setScrolled(window.scrollY > 300);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -47,7 +47,7 @@ export default function FloatingCta() {
       >
         ×
       </button>
-      <p className="pr-6 text-center font-heading text-lg">We're here to help</p>
+      <p className="pr-6 text-center font-heading text-lg">Have a legal matter to discuss?</p>
       <div className="mt-3 flex gap-3">
         <a
           href={site.phoneHref}

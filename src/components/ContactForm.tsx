@@ -28,13 +28,13 @@ export default function ContactForm() {
       <div className="grid gap-4 md:grid-cols-2">
         <div>
           <label htmlFor="firstName" className="mb-1 block text-sm font-semibold">
-            First name
+            First name:
           </label>
           <input id="firstName" name="firstName" type="text" required autoComplete="given-name" className={field} />
         </div>
         <div>
           <label htmlFor="lastName" className="mb-1 block text-sm font-semibold">
-            Last name
+            Last name:
           </label>
           <input id="lastName" name="lastName" type="text" required autoComplete="family-name" className={field} />
         </div>
@@ -43,13 +43,13 @@ export default function ContactForm() {
       <div className="grid gap-4 md:grid-cols-2">
         <div>
           <label htmlFor="email" className="mb-1 block text-sm font-semibold">
-            Email
+            Email:
           </label>
           <input id="email" name="email" type="email" required autoComplete="email" className={field} />
         </div>
         <div>
           <label htmlFor="phone" className="mb-1 block text-sm font-semibold">
-            Mobile phone
+            Mobile phone:
           </label>
           <input id="phone" name="phone" type="tel" required autoComplete="tel" className={field} />
         </div>
@@ -57,7 +57,7 @@ export default function ContactForm() {
 
       <div>
         <label htmlFor="message" className="mb-1 block text-sm font-semibold">
-          Comments <span className="font-normal text-navy/50">(optional)</span>
+          Comments: <span className="font-normal text-navy/50">(optional)</span>
         </label>
         <textarea id="message" name="message" rows={5} className={field} />
       </div>

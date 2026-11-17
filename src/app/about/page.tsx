@@ -19,12 +19,12 @@ export default function About() {
       <section className="bg-cream/80">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 md:grid-cols-5">
           <div
-            className="flex justify-center items-center border-4 border-amber bg-navy p-8 md:col-span-2"
+            className="flex justify-center items-center border-4 border-amber bg-navy p-4 md:col-span-2"
             style={tile}
           >
             <Image
               src="/eric.png"
-              alt="Eric K. Roberts"
+              alt="Eric K. Roberts Portrait"
               width={610}
               height={875}
               className="h-auto w-64 md:w-full"
@@ -32,7 +32,7 @@ export default function About() {
           </div>
             <div className="space-y-6 md:col-span-3 md:self-start">
               <div>
-                <h1 className="font-heading text-3xl leading-tight md:text-4xl">
+                <h1 className="font-heading text-3xl underline underline-offset-5 decoration-1 decoration-amber leading-tight md:text-4xl">
                   About <span className="text-amber">Eric K. Roberts</span>
                 </h1>
               </div>
@@ -50,7 +50,7 @@ export default function About() {
       </section>
 
 
-      {/* Closing box */}
+      {/* Closing box
       <section className="bg-cream/80 px-4 py-12">
         <div className="mx-auto max-w-xl border-2 border-amber bg-white p-8 text-center text-navy shadow-xl shadow-black/20">
           <p className="font-heading text-2xl">Have a legal matter to discuss?</p>
@@ -69,7 +69,7 @@ export default function About() {
             </Link>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }
