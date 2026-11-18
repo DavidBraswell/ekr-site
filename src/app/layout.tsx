@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer"
+import Footer from "@/components/Footer";
 import FloatingCta from "@/components/FloatingCta";
 
 const heading = Playfair_Display({
@@ -34,9 +34,9 @@ export default function RootLayout({
 }) {
   return ( 
     <html lang="en" className={`${heading.variable} ${body.variable}`}>
-      <body className="bg-white font-body text-slate-900 antialiased">
-        <Navbar /> 
-        {children}
+      <body className="flex min-h-screen flex-col bg-white font-body text-slate-900 antialiased">
+        <Navbar />
+        <div className="flex-1">{children}</div>
         <Footer />
         <FloatingCta />
       </body>

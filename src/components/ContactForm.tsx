@@ -1,20 +1,17 @@
 "use client";
 
-import { useState } from "react";
+import { useActionState } from "react";
+import { sendMessage, type ContactState } from "@/app/contact/actions";
 
 const field =
   "w-full border border-navy/30 bg-white px-3 py-2 text-navy placeholder:text-navy/40 focus:border-amber focus:outline-none focus:ring-2 focus:ring-amber/40";
 
+const initial: ContactState = { ok: false };
+
 export default function ContactForm() {
-  const [sent, setSent] = useState(false);
+  const [state, formAction, pending] = useActionState(sendMessage, initial);
 
-  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    // Put real email info here when ready to test or launch
-    setSent(true);
-  }
-
-  if (sent) {
+  if (state.ok) {
     return (
       <div role="status" className="border-2 border-amber/60 p-6 text-center">
         <p className="font-heading text-2xl">Thank you.</p>
@@ -23,8 +20,17 @@ export default function ContactForm() {
     );
   }
 
-   return (
-    <form onSubmit={handleSubmit} className="space-y-4">
+  return (
+    <form action={formAction} className="space-y-4">
+      {/* Honeypot: hidden from people, bots tend to fill it in */}
+      <input
+        name="website"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        className="hidden"
+      />
+
       <div className="grid gap-4 md:grid-cols-2">
         <div>
           <label htmlFor="firstName" className="mb-1 block text-sm font-semibold">
@@ -62,13 +68,19 @@ export default function ContactForm() {
         <textarea id="message" name="message" rows={5} className={field} />
       </div>
 
+      {state.error && (
+        <p role="alert" className="text-sm font-semibold text-red-700">
+          {state.error}
+        </p>
+      )}
+
       <button
         type="submit"
-        className="w-full bg-amber px-6 py-3 font-semibold text-navy transition duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-amber/40"
+        disabled={pending}
+        className="w-full bg-amber px-6 py-3 font-semibold text-navy transition duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-amber/40 disabled:opacity-60 disabled:hover:translate-y-0"
       >
-        Send Message
+        {pending ? "Sending..." : "Send Message"}
       </button>
     </form>
   );
-
 }
