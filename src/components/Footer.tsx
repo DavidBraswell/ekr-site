@@ -28,7 +28,7 @@ export default function Footer() {
                 alt="Eric K. Roberts"
                 width={200}
                 height={63}
-                className="h-auto w-28 md:ml-34 bg-amber p-0.5 md:w-32"
+                className="h-auto w-42 md:ml-34 bg-amber p-0.5 md:w-42"
                 />
             </div>
 

@@ -42,15 +42,22 @@ export default function Services() {
             victims who have been wronged or injured in:
           </h2>
           
-            <ul className="mt-10 grid gap-x-12 md:grid-cols-2">
-              {injury.map((area) => (
-                <li key={area} className="p-6 text-center">
-                  <span className="inline-block underline decoration-amber underline-offset-3 px-6 pb-3 font-heading text-2xl">
-                    {area}
-                  </span>
-                </li>
-              ))}
-            </ul>
+          <ul className="mt-10 grid gap-x-8 md:grid-cols-2">
+            {injury.map((area, index) => (
+              <li
+                key={area}
+                className={`p-6 text-center ${
+                  injury.length % 2 !== 0 && index === injury.length - 1
+                    ? "md:col-span-2"
+                    : ""
+                }`}
+              >
+                <span className="inline-block underline decoration-amber underline-offset-3 px-6 pb-3 font-heading text-2xl">
+                  {area}
+                </span>
+              </li>
+            ))}
+          </ul>
         </div>
       
 
