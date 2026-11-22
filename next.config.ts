@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
       { source: "/home", destination: "/", permanent: true },
       { source: "/about_us", destination: "/about", permanent: true },
       { source: "/contact_us", destination: "/contact", permanent: true },
-      { source: "/testimonials", destination: "/#testimonials", permanent: true },
+      { source: "/testimonials", destination: "/", permanent: true },
     ];
   },
   turbopack: {
