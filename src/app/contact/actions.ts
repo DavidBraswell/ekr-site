@@ -13,7 +13,6 @@ export async function sendMessage(
   if (formData.get("website")) return { ok: true };
 
   const get = (key: string) => String(formData.get(key) ?? "").trim();
-  console.log(formData)
   const firstName = get("firstName");
   const lastName = get("lastName");
   const email = get("email");
