@@ -15,7 +15,7 @@ export default function Home() {
             backgroundRepeat: "repeat",
             backgroundSize: "150px",
           }}>
-        <div className="mx-auto grid max-w-6xl items-end gap-8 px-4 md:grid-cols-2">
+        <div className="mx-auto grid max-w-6xl items-end sm:gap-0 md:gap-8 px-4 md:grid-cols-2">
           <div className="py-10 md:self-center md:py-0 ">
             <h1 className="font-heading text-4xl md:text-6xl [text-shadow:0_2px_4px_rgba(0,0,0,0.5),0_4px_16px_rgba(0,0,0,0.4)]">
               Wronged in Mobile? You don&apos;t have to fight alone.
@@ -43,7 +43,7 @@ export default function Home() {
             width={610}
             height={875}
             priority
-            className="mx-auto h-auto w-64 md:w-full md:max-w-md"
+            className="mx-auto h-auto w-64 py-0 md:w-full md:max-w-md"
           />
         </div>
       </section>
