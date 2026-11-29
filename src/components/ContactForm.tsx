@@ -22,7 +22,7 @@ export default function ContactForm() {
 
   return (
     <form action={formAction} className="space-y-4">
-      {/* Honeypot: hidden from people, bots tend to fill it in */}
+      {/* Honeypot */}
       <input
         name="website"
         tabIndex={-1}
